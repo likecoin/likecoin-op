@@ -72,6 +72,10 @@
       "retry": "重試",
       "title": "簽署確認"
     },
+    "ended": {
+      "substack-link-text": "LikeCoin 的 Substack",
+      "text": "Liker ID、NFT 書和 Writing NFT 的轉移已經結束。由於 LikeCoin Cosmos 鏈已停止運作，資產已無法再轉移。\n\n有關轉移的詳細影響和最終統計數據，您可以在 {link} 上找到詳細報告。"
+    },
     "introduction": {
       "confirm": "確認",
       "text": "Liker Land 已升級技術底層，並換上全新品牌 3ook.com。除了耳目一新的介面，3ook.com 更加入 AI 書僮，讓每本書都變成有聲書。\n\n透過本升級程式，你原有的帳戶（Liker ID）、電子書及 Writing NFT 將無縫升級至 3ook.com。\n\n升級程式開放至 2026 年 2 月 2 日，請儘早升級，以獲得無縫過渡。",
