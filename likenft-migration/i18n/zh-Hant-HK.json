@@ -10,24 +10,9 @@
     },
     "unknown": "未知的錯誤"
   },
-  "migrate": {
-    "classes": "作品",
-    "connect-cosmos-wallet": "連接 Cosmos 錢包",
-    "connect-evm-wallet": "連接 EVM 錢包",
-    "cosmos-wallet-address": "Cosmos 錢包地址：{cosmosWalletAddress}",
-    "evm-wallet-address": "EVM 錢包地址：{evmWalletAddress}",
-    "liker-id": "Liker ID：{likerID}",
-    "migrate-assets": "轉移資產",
-    "migrate-likerid": "轉移 Liker ID",
-    "nfts": "NFTs",
-    "preview": "轉移預覽",
-    "reload-preview": "重新載入預覽",
-    "result": "轉移結果"
-  },
   "section": {
     "asset-preview": {
       "confirm-migration": "確認轉移",
-      "confirm-retry": "確認重試",
       "no-data": "沒有資料",
       "retry": "重試",
       "something-went-wrong": "哎呀！出了點問題。請重試",
@@ -50,15 +35,9 @@
           "tx-hash": "Transaction Hash",
           "type": "類別"
         }
-      },
-      "tooltip": "此為 {date} [{height}] 的快照，如發現有任何遺漏或與您目前的 NFT 錢包不符，請聯絡我們尋求協助。"
+      }
     },
     "confirm-by-signing": {
-      "completed-no-books": {
-        "message": "Liker ID 遷移完成",
-        "no-books": "找不到電子書。",
-        "retry": "重試"
-      },
       "error-type": {
         "liker-id-migration": "Liker ID 遷移",
         "signing": "簽署",
@@ -69,8 +48,7 @@
         "reconnect-evm-wallet": "重新連接 ETH 地址",
         "restart": "重來"
       },
-      "retry": "重試",
-      "title": "簽署確認"
+      "retry": "重試"
     },
     "ended": {
       "substack-link-text": "LikeCoin 的 Substack",
@@ -78,14 +56,9 @@
     },
     "introduction": {
       "confirm": "確認",
-      "text": "Liker Land 已升級技術底層，並換上全新品牌 3ook.com。除了耳目一新的介面，3ook.com 更加入 AI 書僮，讓每本書都變成有聲書。\n\n透過本升級程式，你原有的帳戶（Liker ID）、電子書及 Writing NFT 將無縫升級至 3ook.com。\n\n升級程式開放至 2026 年 2 月 2 日，請儘早升級，以獲得無縫過渡。",
-      "title": "簡介"
+      "text": "Liker Land 已升級技術底層，並換上全新品牌 3ook.com。除了耳目一新的介面，3ook.com 更加入 AI 書僮，讓每本書都變成有聲書。\n\n透過本升級程式，你原有的帳戶（Liker ID）、電子書及 Writing NFT 將無縫升級至 3ook.com。\n\n升級程式開放至 2026 年 2 月 2 日，請儘早升級，以獲得無縫過渡。"
     },
     "migration-result": {
-      "estimated-finished-time": "預計在{estimatedFinishedTime}完成",
-      "failed-message": "有 {count} 個轉移失敗，請重試或聯絡我們尋求協助",
-      "in-progress": "(進行中)",
-      "retry": "重試",
       "table": {
         "data": {
           "status": {
@@ -113,12 +86,7 @@
           "tx-hash": "Transaction Hash",
           "type": "類別"
         }
-      },
-      "title": "轉移結果",
-      "wrapping-up": "最後整理中⋯⋯"
-    },
-    "start-migration": {
-      "title": "開始轉移"
+      }
     },
     "wallet-connect": {
       "connect-likecoin-wallet": "連接 LikeCoin 錢包",
@@ -127,8 +95,7 @@
       "eth-address": "ETH 地址",
       "likecoin-wallet": "LikeCoin 錢包",
       "liker-id": "Liker ID",
-      "migration-wallet": "轉換對應錢包",
-      "title": "連接錢包"
+      "migration-wallet": "轉換對應錢包"
     }
   },
   "table": {
